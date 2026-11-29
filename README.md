@@ -1,4 +1,4 @@
-### Hi, I'm Tuan (Tony) Bui · Bùi Anh Tuấn
+### Hi, I'm Tuan (Tony) Bui
 
 **Business Analyst & Senior Fullstack Developer** · Ho Chi Minh City, Vietnam
 
@@ -13,7 +13,7 @@ I turn how travel companies and bus operators actually run into software that ru
 
 **Featured**
 
-🌏 **Travel company platform** – one multi-tenant system that runs the websites and back office of travel companies. In use at travel companies **Văn Hóa Việt** and **Cộng Đồng Châu Á**. Sample sites (sample tour data): [Văn Hóa Việt](https://vhv.dulichreal.com/) · [Cộng Đồng Châu Á](https://beta.dulichcongdongchaua.com/)
+🌏 **Travel company platform** – one multi-tenant system that runs the websites and back office of travel companies. In use at travel companies **Van Hoa Viet** and **Cong Dong Chau A**. Sample sites (sample tour data): [Van Hoa Viet](https://vhv.dulichreal.com/) · [Cong Dong Chau A](https://beta.dulichcongdongchaua.com/)
 
 | Business line | What customers can do online | What staff manage in the back office |
 | --- | --- | --- |
@@ -26,7 +26,7 @@ I turn how travel companies and bus operators actually run into software that ru
 
 All modules run on the same metadata-driven CMS and auto-generated API, so each company's process can be adjusted without rewriting screens.
 
-📄 Feature overview (PDF, Vietnamese): [Travel platform](docs/dulichreal-platform-vi.pdf) · live demo: [beta.dulichreal.com](https://beta.dulichreal.com/) · [Roadmap](https://github.com/users/vhvanhtuan/projects/4)
+🔗 Live demo: [beta.dulichreal.com](https://beta.dulichreal.com/) · [Roadmap](https://github.com/users/vhvanhtuan/projects/4)
 
 🚌 **Bus operator platform** – ticketing, cargo and cash control for intercity bus companies, used daily at the counter, on the bus and at every station. Live demo (shared sample data): [online booking](https://vexedemo.dulichreal.com/) · [back office](https://vexedemo.dulichreal.com/control2) (login `tester` / `tester`)
 
@@ -39,9 +39,9 @@ All modules run on the same metadata-driven CMS and auto-generated API, so each 
 
 Two counters selling the same trip never sell the same seat: the seat map refreshes every few seconds and double booking is blocked at the database level.
 
-In daily use at **Hải Duyên** bus company — one of the large bus operators in Cai Lậy, Tiền Giang — since 2025.
+In daily use at **Hai Duyen** bus company, one of the large bus operators in the Mekong Delta, since 2025.
 
-📄 [Full feature page: bus ticketing & cargo](docs/bus-ticketing-cargo.md) · [Trial guide for bus operators (PDF, Vietnamese)](docs/kich-ban-dung-thu-ve-xe-demo-cho-nha-xe.pdf) · [Roadmap](https://github.com/users/vhvanhtuan/projects/3)
+📄 [Full feature page: bus ticketing & cargo](docs/bus-ticketing-cargo.md) · [Roadmap](https://github.com/users/vhvanhtuan/projects/3)
 
 🏗️ **Platform architecture** – how the two platforms are built under the hood
 
@@ -78,7 +78,7 @@ Both platforms share one PHP codebase. Each company (tenant) enables only the mo
 
 Screens with special logic (seat maps, barcode scanning) are still built by hand; everything else — master data and day-to-day records — runs on the CMS. Adding a new record type such as agent contracts is configuration, not a development project.
 
-📄 [CMS overview (PDF, Vietnamese)](docs/cms-tu-sinh-vi.pdf) · [Metadata-driven CMS — expert analysis (PDF, Vietnamese)](docs/metadata-driven-cms-%E2%80%94-phan-tich-tu-goc-do-chuyen-gia.pdf) · [Roadmap](https://github.com/users/vhvanhtuan/projects/5)
+🗺️ [Roadmap](https://github.com/users/vhvanhtuan/projects/5)
 
 🛠️ **Declarative Admin CMS** – the second generation of the CMS, built as a standalone product. It runs the back office of the **Miracle Patterns** sewing-pattern store and installs into a new project on ordinary shared hosting.
 
@@ -93,12 +93,7 @@ Screens with special logic (seat maps, barcode scanning) are still built by hand
 
 The same declaration that builds the screens also serves a JSON API, so a new table is a new admin page and a new secured API resource at once. In production: 18 business tables, 663 patterns, thousands of orders, on PHP 8 and MariaDB with no framework.
 
-<p>
-<img src="docs/img/declarative-cms-list.png" alt="Generic list screen showing 663 sewing patterns with filters and row actions" width="49%">
-<img src="docs/img/declarative-cms-fields.png" alt="The cms_fields table: 207 field definitions edited inside the CMS itself" width="49%">
-</p>
-
-<sub>Left: one list screen serves every table. Right: the CMS describes itself; every field is a row you can edit. Source code is proprietary and not published.</sub>
+<sub>Source code is proprietary and not published.</sub>
 
 **Stack**
 
@@ -110,7 +105,7 @@ Interview the people who do the work → model the process and status flows → 
 
 **Contact**
 
-[LinkedIn](https://www.linkedin.com/in/tonybui-dev) · [thiendi.com](https://thiendi.com)
+[LinkedIn](https://www.linkedin.com/in/tonybui-dev) · [thiendi.com](https://thiendi.com) · hb.anhtuan@gmail.com
 
 Open to Business Analyst or Senior Fullstack roles and direct implementation projects.
 

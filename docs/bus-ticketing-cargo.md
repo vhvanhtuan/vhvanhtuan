@@ -5,7 +5,6 @@ Software for intercity bus companies that sell seats and carry parcels on the sa
 **Live demo** (shared sample data, routes SG-CB / CB-SG, 28-seat buses):
 - Online booking: [vexedemo.dulichreal.com](https://vexedemo.dulichreal.com/)
 - Back office: [vexedemo.dulichreal.com/control2](https://vexedemo.dulichreal.com/control2), login `tester` / `tester`
-- Step-by-step trial guide for bus operators (PDF, Vietnamese): [kich-ban-dung-thu-ve-xe-demo-cho-nha-xe.pdf](kich-ban-dung-thu-ve-xe-demo-cho-nha-xe.pdf)
 
 ## One working day on the system
 
