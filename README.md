@@ -9,6 +9,7 @@ I turn how travel companies and bus operators actually run into software that ru
 - Ticketing and cargo systems for bus operators: seat maps, double-booking prevented at the database level, 4-step cargo flow with QR scanning on phones, cash collection by office
 - Travel company platforms: tour booking websites, group tours, visa, flights, hotels, car rental, CRM and back office
 - Metadata-driven CMS back offices on React + PHP + MySQL
+- E-commerce for digital products: a bilingual sewing-pattern store with bank-transfer QR payments, automatic order matching and per-size download rights
 
 **Featured**
 
@@ -79,11 +80,29 @@ Screens with special logic (seat maps, barcode scanning) are still built by hand
 
 📄 [CMS overview (PDF, Vietnamese)](docs/cms-tu-sinh-vi.pdf) · [Metadata-driven CMS — expert analysis (PDF, Vietnamese)](docs/metadata-driven-cms-%E2%80%94-phan-tich-tu-goc-do-chuyen-gia.pdf) · [Roadmap](https://github.com/users/vhvanhtuan/projects/5)
 
-🤖 **AI-assisted engineering** – I use Claude Code daily as part of a reviewed workflow: plan first, then specialized sub-agents for code search, security review and documentation, with every change going through a pull request. Routine operations (data checks, scheduled reports by email) run as automated AI tasks on the cheapest model that does the job.
+🛠️ **Declarative Admin CMS** – the second generation of the CMS, built as a standalone product. It runs the back office of the **Miracle Patterns** sewing-pattern store and installs into a new project on ordinary shared hosting.
+
+<img src="docs/img/declarative-admin-cms.png" alt="Declarative admin CMS: declare a table once and get an admin panel and an API" width="640">
+
+| Declared as data | What it generates |
+| --- | --- |
+| Tables and menu groups | Menu entries for permitted roles; child tables (sizes, images) edited inline with the parent |
+| Fields (207 definitions) | Lists, filters, edit forms, dropdowns from saved queries, file uploads |
+| Role permissions | Read / create / update / delete / own rows only, enforced on the server for screens and API alike |
+| Actions and dashboard tiles | Business buttons (approve order, grant access) with an audit log; KPI tiles scoped to the viewer's permissions |
+
+The same declaration that builds the screens also serves a JSON API, so a new table is a new admin page and a new secured API resource at once. In production: 18 business tables, 663 patterns, thousands of orders, on PHP 8 and MariaDB with no framework.
+
+<p>
+<img src="docs/img/declarative-cms-list.png" alt="Generic list screen showing 663 sewing patterns with filters and row actions" width="49%">
+<img src="docs/img/declarative-cms-fields.png" alt="The cms_fields table: 207 field definitions edited inside the CMS itself" width="49%">
+</p>
+
+<sub>Left: one list screen serves every table. Right: the CMS describes itself; every field is a row you can edit. Source code is proprietary and not published.</sub>
 
 **Stack**
 
-React · JavaScript · PHP · MySQL / MariaDB · REST API · Git / GitHub · Claude Code · *currently learning: Docker, AWS*
+React · JavaScript · PHP · MySQL / MariaDB · REST API · Git / GitHub · *currently learning: Docker, AWS*
 
 **How I work**
 
@@ -91,8 +110,7 @@ Interview the people who do the work → model the process and status flows → 
 
 **Contact**
 
-[LinkedIn](https://www.linkedin.com/in/tuan-bui-anh-70659784) · [thiendi.com](https://thiendi.com) · hb.anhtuan@gmail.com (Tuan / Tony)
+[LinkedIn](https://www.linkedin.com/in/tonybui-dev) · [thiendi.com](https://thiendi.com)
 
----
+Open to Business Analyst or Senior Fullstack roles and direct implementation projects.
 
-<sub>Tiếng Việt: Phân tích nghiệp vụ và phát triển hệ thống quản lý cho công ty du lịch và nhà xe. Đang tìm vị trí BA / Senior Fullstack hoặc dự án triển khai trực tiếp.</sub>
