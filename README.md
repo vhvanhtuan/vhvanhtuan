@@ -2,7 +2,7 @@
 
 **Business Analyst & Senior Fullstack Developer** · Ho Chi Minh City, Vietnam
 
-I turn how travel companies and bus operators actually run into software that runs every day: from business analysis and database design to coding and operations. I have led technical work and digitization at travel companies since 2005.
+I turn how travel companies and bus operators actually run into software that runs every day: from business analysis and database design to coding and operations. I have led technical work and digitization at travel companies since 2010.
 
 **What I build**
 
@@ -28,7 +28,7 @@ All modules run on the same metadata-driven CMS and auto-generated API, so each 
 
 🔗 Live demo: [beta.dulichreal.com](https://beta.dulichreal.com/) · [Roadmap](https://github.com/users/vhvanhtuan/projects/4)
 
-🚌 **Bus operator platform** – ticketing, cargo and cash control for intercity bus companies, used daily at the counter, on the bus and at every station. Live demo (shared sample data): [online booking](https://vexedemo.dulichreal.com/) · [back office](https://vexedemo.dulichreal.com/control2) (login `tester` / `tester`)
+🚌 **Bus operator platform** – ticketing, cargo and cash control for intercity bus companies, used daily at the counter, on the bus and at every station. Live demo (shared sample data): [online booking](https://vexedemo.dulichreal.com/) · [back office](https://vexedemo.dulichreal.com/control2)
 
 | Business line | What customers can do online | What staff manage in the back office |
 | --- | --- | --- |
@@ -105,7 +105,7 @@ Interview the people who do the work → model the process and status flows → 
 
 **Contact**
 
-[LinkedIn](https://www.linkedin.com/in/tonybui-dev) · [thiendi.com](https://thiendi.com) · hb.anhtuan@gmail.com
+[LinkedIn](https://www.linkedin.com/in/tonybui-dev) · [thiendi.com](https://thiendi.com) · thiendiservice@gmail.com
 
 Open to Business Analyst or Senior Fullstack roles and direct implementation projects.
 
