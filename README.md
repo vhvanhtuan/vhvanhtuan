@@ -117,7 +117,7 @@ I run [Thiên Di](https://thiendi.com), a studio that designs and builds busines
 
 **Stack**
 
-PHP · JavaScript · Python · Java · SQL (MySQL / MariaDB) · HTML · CSS · React · REST API · Git / GitHub ·
+PHP · JavaScript · Python · Java · SQL (MySQL / MariaDB) · HTML · CSS · React · REST API · Git / GitHub
 
 **How I work**
 
