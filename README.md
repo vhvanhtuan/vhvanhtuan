@@ -125,7 +125,11 @@ Interview the people who do the work → model the process and status flows → 
 
 **Contact**
 
-[LinkedIn](https://www.linkedin.com/in/tonybui-dev) · [thiendi.com](https://thiendi.com) · thiendiservice@gmail.com · hb.anhtuan@gmail.com
+[LinkedIn](https://www.linkedin.com/in/tonybui-dev) · [thiendi.com](https://thiendi.com)
+
+Work with Thiên Di: thiendiservice@gmail.com
+
+Hiring and personal: hb.anhtuan@gmail.com
 
 Open to Business Analyst or Senior Fullstack roles and direct implementation projects.
 
