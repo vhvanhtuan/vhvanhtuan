@@ -125,7 +125,7 @@ Interview the people who do the work → model the process and status flows → 
 
 **Contact**
 
-[LinkedIn](https://www.linkedin.com/in/tonybui-dev) · [thiendi.com](https://thiendi.com)
+[LinkedIn](https://www.linkedin.com/in/tony-bui-thiendi) · [thiendi.com](https://thiendi.com)
 
 Work with Thiên Di: thiendiservice@gmail.com
 
