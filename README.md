@@ -95,6 +95,21 @@ The same declaration that builds the screens also serves a JSON API, so a new ta
 
 <sub>Source code is proprietary and not published.</sub>
 
+**Projects**
+
+| Project | What it is | Status | Link |
+| --- | --- | --- | --- |
+| Thiên Di | Company site with service, project and article pages, built on our metadata-driven CMS | Live since 10-12-2026 | [thiendi.com](https://thiendi.com) |
+| Hai Duyen bus operator platform | Ticketing, cargo and cash control for an intercity bus company | In daily use since 2025 | n/a |
+| Hai Duyen driver app | Driver app for trips, cargo and messaging with dispatch | In use | n/a |
+| Travel company platform (multi-tenant) | Websites and back office for travel companies: tours, group tours, car rental, CRM | In use | See Featured above |
+| Saigon Viet Travel | Control system for a travel company | In use | n/a |
+| Viet Love Travel | Website rebuilt from scratch, replacing a 2015 WordPress site | In use | [vietlovetravel.com](https://vietlovetravel.com) |
+| Tan Dai Quang Tourist | Website rebuilt in 2026 with a business back office | Delivered | [tandaiquang.com](https://tandaiquang.com) |
+| HD Travel | Website redesign with an API for data exchange | In development | n/a |
+| Baking supplies store | Upgraded website with a new look, new technology and a stronger back office | In testing | [new.dungculambanh.com](https://new.dungculambanh.com) |
+| Miracle Patterns | Sewing-pattern store on Etsy with our CMS back office | Running | [Etsy shop](https://www.etsy.com/shop/MiraclePatterns) |
+
 **Stack**
 
 React · JavaScript · PHP · MySQL / MariaDB · REST API · Git / GitHub · *currently learning: Docker, AWS*
