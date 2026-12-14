@@ -10,27 +10,24 @@ I work on both sides of a software project. I sit with the people who run the bu
 
 Tables, fields and permissions are rows of data. One generic engine reads them and produces the list, form, filter, export, role-based access, dashboards and an internal chat. A new kind of record becomes configuration, not a development task. Only screens with real special logic (seat maps, barcode scanning) are hand-built.
 
-- Plain PHP 8 and MariaDB, no framework, runs on ordinary shared hosting
 - Powers the back office of several client systems: a bus ticketing and cargo platform, a multi-company travel platform, a lunch-ordering platform, a baking-tools store, and a sewing-pattern store
-- Permissions are enforced on the server for screens and API alike; the browser never sends SQL
-
-<img src="docs/cms-diagram-en.svg" alt="Declare once, one shared engine builds every screen" width="640">
+- Each user sees only the screens and actions their role allows.
 
 ## Systems I've built
 
-🚌 **Bus operator platform** — ticketing, cargo and cash control for intercity bus companies. In daily use at Hai Duyen bus company since 2025.
-Two counters selling the same trip never sell the same seat: double booking is blocked at the database level. Cargo goes load → unload → deliver, scanned with a phone camera, and a wrong step is rejected. Every ticket change is logged with who and when.
+🚌 **Bus operator platform** — ticketing, cargo and cash control for intercity bus companies. In daily use at Hai Duyen bus company since 2025 (the earlier system).
+Two counters selling the same trip never sell the same seat: double booking is blocked by the system at the moment of sale. Cargo goes load → unload → deliver, scanned with a phone camera, and a wrong step is rejected. Every ticket change is logged with who and when.
 [Live demo](https://vexedemo.dulichreal.com/) · [Back office](https://vexedemo.dulichreal.com/control2) · [Feature page](docs/bus-ticketing-cargo.md)
 
-🌏 **Travel company platform** — one multi-tenant system running the website and back office for travel companies: tours and departure calendars, group tours, car rental, visa, flights, CRM, receipts and receivables. In use at Van Hoa Viet and Cong Dong Chau A.
+🌏 **Travel company platform** — one multi-tenant system running the website and back office for travel companies: tours and departure calendars, group tours, car rental, visa, flights, CRM, receipts and receivables. Used by Van Hoa Viet and Cong Dong Chau A on the earlier system; the next version is in development.
 [Demo](https://beta.dulichreal.com/) · [Roadmap](https://github.com/users/vhvanhtuan/projects/4)
 
-🛍️ **Baking tools store (in testing)** — a storefront for imported goods where many items are not in stock. It sells in-stock items normally and takes made-to-order items through a bounded price negotiation: at most 3 rounds, one open offer at a time, and an order tracking link. I wrote the business rules and the 7-state order lifecycle first, then migrated 172 products from the legacy database.
+🛍️ **Baking tools store (in testing)** — a storefront for imported goods where many items are not in stock. It sells in-stock items normally and takes made-to-order items through a bounded price negotiation: at most 3 rounds, one open offer at a time, and an order tracking link. I wrote the business rules and the 7-state order lifecycle first, then moved 172 products over from the old system.
 [Test site](https://new.dungculambanh.com)
 
 🍱 **Office lunch ordering** — individual and group orders with a profit-sharing model with the kitchen partner and per-kitchen cutoff rules.
 
-🧵 **Miracle Patterns** — bilingual sewing-pattern store on Etsy with a CMS back office: bank-transfer QR payments, automatic order matching, per-size download rights. 18 business tables, 663 patterns in production.
+🧵 **Miracle Patterns** — bilingual sewing-pattern store on Etsy with a CMS back office: bank-transfer QR payments, automatic order matching, per-size download rights. 663 patterns in production.
 [Shop](https://www.etsy.com/shop/MiraclePatterns)
 
 ## Business analysis work
@@ -44,10 +41,6 @@ Two counters selling the same trip never sell the same seat: double booking is b
 ## Thiên Di
 
 I run [Thiên Di](https://thiendi.com), a small studio that designs and builds business websites and management systems. The way we work: understand the process, design, build, hand over, then keep it backed up and secure.
-
-## Stack
-
-PHP · MariaDB / MySQL · JavaScript · React · Python · Java · REST APIs · Git
 
 ## Contact
 
