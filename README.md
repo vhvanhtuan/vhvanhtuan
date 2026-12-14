@@ -2,13 +2,11 @@
 
 **Business analyst and full-stack developer since 2010** · Ho Chi Minh City, Vietnam
 
-I work on both sides of a software project. I sit with the people who run the business (bus counters, travel agents, shop owners), write down how the work really happens, and then build the system myself: database, API, admin screens, deployment.
+I work on both sides of a software project. I sit with the people who run the business (bus counters, travel agents, shop owners), write down how the work really happens, and then build the system myself.
 
 ## The one thing I'd like you to look at
 
 **A declarative admin CMS I built once and reused across client projects.**
-
-Tables, fields and permissions are rows of data. One generic engine reads them and produces the list, form, filter, export, role-based access, dashboards and an internal chat. A new kind of record becomes configuration, not a development task. Only screens with real special logic (seat maps, barcode scanning) are hand-built.
 
 - Powers the back office of several client systems: a bus ticketing and cargo platform, a multi-company travel platform, a lunch-ordering platform, a baking-tools store, and a sewing-pattern store
 - Each user sees only the screens and actions their role allows.
