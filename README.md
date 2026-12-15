@@ -23,9 +23,11 @@ Two counters selling the same trip never sell the same seat: double booking is b
 🛍️ **Baking tools store (in testing)** — a storefront for imported goods where many items are not in stock. It sells in-stock items normally and takes made-to-order items through a bounded price negotiation: at most 3 rounds, one open offer at a time, and an order tracking link. I wrote the business rules and the 7-state order lifecycle first, then moved 172 products over from the old system.
 [Test site](https://new.dungculambanh.com)
 
+![Storefront that sells in-stock items right away and takes made-to-order requests with a reference price.](docs/img/baking-tools-storefront.png)
+
 🍱 **Office lunch ordering** — individual and group orders with a profit-sharing model with the kitchen partner and per-kitchen cutoff rules.
 
-🧵 **Miracle Patterns** — bilingual sewing-pattern store on Etsy with a CMS back office: bank-transfer QR payments, automatic order matching, per-size download rights. 663 patterns in production.
+🧵 **Miracle Patterns** — bilingual sewing-pattern store on Etsy with a CMS back office: bank-transfer QR payments, automatic order matching, per-size download rights.
 [Shop](https://www.etsy.com/shop/MiraclePatterns)
 
 ## Business analysis work
