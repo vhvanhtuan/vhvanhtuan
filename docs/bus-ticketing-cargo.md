@@ -4,7 +4,7 @@ Software for intercity bus companies that sell seats and carry parcels on the sa
 
 **Live demo** (shared sample data, routes SG-CB / CB-SG, 28-seat buses):
 - Online booking: [vexedemo.dulichreal.com](https://vexedemo.dulichreal.com/)
-- Back office: [vexedemo.dulichreal.com/control2](https://vexedemo.dulichreal.com/control2), login `tester` / `tester`
+- Back office: [vexedemo.dulichreal.com/control2](https://vexedemo.dulichreal.com/control2)
 
 ## One working day on the system
 
@@ -35,7 +35,7 @@ Trips ──► Sell seats ──► Print lists for the driver
 | Print seat map, passenger list, pick-up list and shuttle list for the driver | |
 | Search all tickets by the last digits of a phone number | |
 
-Two counters selling the same trip never sell the same seat: the seat map refreshes every few seconds and double booking is blocked at the database level.
+Two counters selling the same trip never sell the same seat: the seat map refreshes every few seconds and double booking is blocked by the system at the moment of sale.
 
 ## Cargo
 
@@ -53,9 +53,5 @@ Station screens group parcels by state: newly received, on outgoing buses, on in
 - Ticket revenue by trip and route for any date range, with Excel export.
 - Cargo cash per staff member per shift: freight collected when sending, freight collected on delivery, COD.
 - One click turns a staff member's list into a collection receipt; receipts can be reviewed order by order.
-
-## Built with
-
-PHP · MySQL / MariaDB · JavaScript · runs on desktop browsers and phones (barcode scanning with the camera).
 
 [← Back to profile](../README.md)

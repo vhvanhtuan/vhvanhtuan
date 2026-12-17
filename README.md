@@ -20,7 +20,7 @@ Two counters selling the same trip never sell the same seat: double booking is b
 🌏 **Travel company platform** — one system running the website and back office for several travel companies: tours and departure calendars, group tours, car rental, visa, flights, CRM, receipts and receivables. Used by Van Hoa Viet and Cong Dong Chau A on the earlier system; the next version is in development.
 [Demo](https://beta.dulichreal.com/) · [Roadmap](https://github.com/users/vhvanhtuan/projects/4)
 
-🛍️ **Baking tools store (in testing)** — a storefront for imported goods where many items are not in stock. It sells in-stock items normally and takes made-to-order items through a bounded price negotiation: at most 3 rounds, one open offer at a time, and an order tracking link. I wrote the business rules and the 7-state order lifecycle first, then moved 172 products over from the old system.
+🛍️ **Baking tools store (in testing)** — a storefront for imported goods where many items are not in stock. It sells in-stock items normally and takes made-to-order items through a bounded price negotiation: at most 3 rounds, one open offer at a time, and an order tracking link. I wrote the business rules and the a clear order lifecycle first, then moved 172 products over from the old system.
 [Test site](https://new.dungculambanh.com)
 
 ![Storefront that sells in-stock items right away and takes made-to-order requests with a reference price.](docs/img/baking-tools-storefront.png)
